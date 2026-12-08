@@ -19,7 +19,7 @@ class _ContadorPageState extends State<ContadorPage> {
         child: const Icon(Icons.add),
         onPressed: () {
           print(counter);
-          if(counter > 5) return;
+          if(counter >= 5) return;
           setState(() {
           });
           counter = counter + 1;

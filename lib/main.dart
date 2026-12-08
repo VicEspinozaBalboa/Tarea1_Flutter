@@ -1,5 +1,6 @@
 import 'package:ejemplo1/pages/basico_page.dart';
 import 'package:ejemplo1/pages/contador_page.dart';
+import 'package:ejemplo1/pages/device_info_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
@@ -14,10 +15,11 @@ class MainApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Diseño Basico',
-      initialRoute: 'basico',
+      initialRoute: 'info_device',
       routes: {
         'basico' : (BuildContext context) => BasicoPage(),
-        'counter' : (BuildContext context) => ContadorPage()
+        'contador' : (BuildContext context) => ContadorPage(),
+        'info_device' : (BuildContext context) => DeviceInfoPage(),
       },
     );
   }
