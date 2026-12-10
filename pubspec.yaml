@@ -8,8 +8,12 @@ environment:
 
 dependencies:
   device_info_plus: ^13.3.0
+  dio: ^5.11.1
   flutter:
     sdk: flutter
+  flutter_dotenv: ^6.0.2
+  hive_ce : ^2.24.0
+  hive_ce_flutter : ^2.6.0
   material_ui: ^1.1.0
 
 dev_dependencies:
@@ -22,3 +26,4 @@ flutter:
 
   assets:
     - assets/
+    - .env
